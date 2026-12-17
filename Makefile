@@ -24,7 +24,7 @@ linting: coverage
 		--network $(SONAR_NETWORK) \
 		-v .:/usr/src \
 		-u $$(id -u):$$(id -g) \
-		sonarsource/sonar-scanner-cli
+		sonarsource/sonar-scanner-cli -X
 
 docker:
 		docker build -t grade-compass-backend:latest backend
